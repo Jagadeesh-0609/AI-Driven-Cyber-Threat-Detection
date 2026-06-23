@@ -1,0 +1,7 @@
+venv/
+model.pkl
+vectorizer.pkl
+__pycache__/
+*.pyc
+.vscode/
+*.log
